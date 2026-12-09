@@ -51,15 +51,16 @@ I'm also moving my prescriptions to another pharmacy. The new pharmacy can trans
 
 ## City incentive research
 
-The city's own records show a Payson incentive for this Walgreens:
+Full details, quotes and sources are in **`walgreens-payson-tax-incentive-research.md`**. In short:
 
-- **May 2025 council minutes** list a Redevelopment Agency (RDA) budget item: *"Town ($36,000) – Walgreen Agreement (ends October 2028)."*
-- **June 2020 council and RDA minutes** list *"$14,000 to offset the Walgreens Reimbursement Agreement."*
-- An RDA reimbursement agreement usually pays part of a business's new property taxes back to it to support development.
-- **I couldn't find the meeting where it was first approved.** The agreement ends in October 2028, so it was probably approved around 2008, which fits a typical 20-year RDA term. The original is probably held by the Payson City Recorder.
-- A 2026 public notice lists Payson store #13011 with a *"purchase agreement February 26, 2026."* What that means is unclear, so it is left out of the drafts.
+- **What it is:** Payson's audited financial reports (2021–2024) list a "Tax Abatement" in which *"a combination of Sales and Property Tax"* is *"rebated to 100 & Main, LLC. The total of the rebate is $391,968 or 20 years, whichever comes first. The agreement began October of 2008."* City budgets and minutes call it the **"Walgreens Agreement."**
+- **Who gets the money:** 100 & Main, LLC, which is probably the company that developed or owns the store property. I couldn't confirm its link to Walgreens.
+- **Payments:** about $10,500–$15,200 a year from FY2014 to FY2024, **$138,416** in documented payments. The FY2025 projection is $27,000. The city budgeted **$36,000** for FY2026 and proposed the same for FY2027.
+- **End date:** **October 2028.** The city won't reach the cap before then.
+- **Original 2008 approval:** not found. The old minutes are on a city website that couldn't be reached.
+- **The February 26, 2026 "purchase agreement":** a statewide beer license ownership change covering about 30 Utah Walgreens stores. It has **nothing to do** with the city incentive.
 
-**Note:** These agreements usually cover building and tax payments, not service standards like answering the phone. The council email asks the city to end the agreement *at the earliest opportunity the agreement allows* and not to renew it. It does not claim Walgreens broke the agreement.
+**Note:** The agreement is a signed contract that ends in October 2028, and it doesn't cover service standards like answering the phone. The council email asks the city not to renew or extend it, to publish what's been paid, and to require service commitments in future deals. It does not claim Walgreens broke the agreement.
 
 ---
 
@@ -92,14 +93,14 @@ The city's own records show a Payson incentive for this Walgreens:
 >
 > Dear Mayor and Members of the Payson City Council,
 >
-> I'm a Payson resident writing about the Walgreens at 132 N Main St and the city's Redevelopment Agency agreement with it. Recent city budgets list it as the "Walgreen Agreement," $36,000, running through October 2028.
+> I'm a Payson resident writing about the Walgreens at 132 N Main St and the city's tax rebate agreement for it. According to the city's audited financial reports, since October 2008 Payson has rebated a combination of sales and property tax to 100 & Main, LLC, up to $391,968 over 20 years, ending in October 2028. City budgets call this the "Walgreens Agreement." The city budgeted $36,000 for it this year, more than double what it paid a few years ago.
 >
 > I've attached a screenshot of a call I made to the store at (801) 465-0125 on December 9, 2026. I was on hold for over 28 minutes and nobody answered. It would have been faster to drive to the store. This wasn't a one-time problem. I can't reach this store by phone, again and again. For a pharmacy, that's a real hardship, especially for elderly, homebound, and disabled residents who rely on it for their medications.
 >
 > Because of this, I'm moving my prescriptions and business to another pharmacy. I'm also asking the council to stop spending public money on this business. Specifically, I ask that the council:
 >
-> 1. Review the Walgreens agreement and end it at the earliest opportunity the agreement allows.
-> 2. Not renew or extend it, and offer no new incentives to this location.
+> 1. Not renew or extend the Walgreens agreement, and offer no new incentives to this location. If the agreement allows it to end earlier, end it.
+> 2. Publish the agreement and the total amount paid under it since 2008, and explain why this year's payment rose to $36,000.
 > 3. Require service and community commitments in any future business incentive agreements.
 >
 > Payson taxpayers shouldn't be funding a business that won't answer its phone for the residents it serves. Please let me know whether the council will take this up. I'm willing to speak during public comment at an upcoming meeting.
@@ -147,7 +148,7 @@ The city's own records show a Payson incentive for this Walgreens:
 - [ ] Post the 1-star Google review with the screenshot
 - [ ] Transfer your prescriptions to a new pharmacy
 - [ ] (Optional) Speak during public comment at a Payson City Council meeting
-- [ ] (Optional) Ask the Payson City Recorder for a copy of the original Walgreens RDA agreement
+- [ ] (Optional) Send the Payson City Recorder a public records (GRAMA) request for the 2008 agreement with 100 & Main, LLC, the minutes that approved it, and yearly payments since 2008
 
 ---
 
@@ -163,4 +164,4 @@ The city's own records show a Payson incentive for this Walgreens:
 - [Payson City Council minutes, Aug 2025](https://www.paysonutah.gov/AgendaCenter/ViewFile/Minutes/_08062025-159)
 - [Payson City Council, Utah Public Notice listing](https://www.utah.gov/pmn/sitemap/publicbody/667.html)
 
-*The city records were found through search-result excerpts. This session's network blocks those sites, so the full documents couldn't be opened to check them.*
+*The city records above were later opened and checked in full. See `walgreens-payson-tax-incentive-research.md` for the complete source list, including the audited financial reports and budgets.*
